@@ -1,0 +1,30 @@
+{
+  "name": "routed-pi",
+  "version": "0.1.0",
+  "description": "A model router extension for the Pi coding agent: two decision engines behind one interface, a policy a non-engineer can read, every model switch priced before it happens, one JSONL record per decision, one command to turn it all off.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "model-router",
+    "llm",
+    "cost"
+  ],
+  "files": [
+    "src",
+    "policy",
+    "prices",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.6.0"
+  }
+}
