@@ -1,6 +1,6 @@
 {
   "name": "routed-pi",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A model router extension for the Pi coding agent: two decision engines behind one interface, a policy a non-engineer can read, every model switch priced before it happens, one JSONL record per decision, one command to turn it all off.",
   "type": "module",
   "license": "MIT",

@@ -1,3 +1,7 @@
+## 0.1.1 - 2026-12-12
+
+Republish of 0.1.0 (the first publish was accepted with 202 but lost to an npm login-flow stage placeholder).
+
 # Changelog
 
 ## 0.1.0 - 2026-12-12
