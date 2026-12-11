@@ -5,6 +5,7 @@
   "type": "module",
   "license": "MIT",
   "keywords": [
+    "pi-package",
     "pi",
     "pi-coding-agent",
     "extension",
@@ -26,5 +27,15 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/SolomonZinabu/routed-pi.git"
+  },
+  "homepage": "https://github.com/SolomonZinabu/routed-pi",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
   }
 }

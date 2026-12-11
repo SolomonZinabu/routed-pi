@@ -33,10 +33,12 @@ signals → engine advises → policy floors decide → switch priced → setMod
 
 ## Install
 
-Pi loads extensions as TypeScript. Point Pi at this package's entry file:
-
 ```bash
-pi --extension /path/to/routed-pi/src/index.ts
+pi install npm:routed-pi          # from the npm registry
+# or straight from source:
+pi install git:github.com/SolomonZinabu/routed-pi
+# or try it once without installing:
+pi -e npm:routed-pi
 ```
 
 Develop:
